@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generated_at": "2026-12-18T05:37:29.993469+00:00",
+    "generated_at": "2026-12-18T15:07:12.951202+00:00",
     "data_sources": [
       "Vast.ai GPU Market",
       "Open-Meteo Global Weather"
@@ -17,10 +17,49 @@
       "location_country": "FI",
       "latitude": 60.1699,
       "longitude": 24.9384,
-      "wind_speed_kmh": 13.3,
+      "wind_speed_kmh": 6.5,
       "solar_irradiance_wm2": 0.0,
-      "eco_compute_score": 27.7,
+      "eco_compute_score": 13.5,
       "agent_directive": "RESTRICT ROUTING: Avoid FI for non-urgent tasks. High grid carbon intensity relative to spot cost."
+    },
+    {
+      "machine_id": 10102,
+      "gpu_model": "A100 SXM4",
+      "num_gpus": 8,
+      "price_usd_per_hour": 1.45,
+      "location_country": "NO",
+      "latitude": 59.9139,
+      "longitude": 10.7522,
+      "wind_speed_kmh": 10.1,
+      "solar_irradiance_wm2": 0.0,
+      "eco_compute_score": 7.0,
+      "agent_directive": "RESTRICT ROUTING: Avoid NO for non-urgent tasks. High grid carbon intensity relative to spot cost."
+    },
+    {
+      "machine_id": 10101,
+      "gpu_model": "H100 SXM",
+      "num_gpus": 8,
+      "price_usd_per_hour": 2.85,
+      "location_country": "IS",
+      "latitude": 64.1466,
+      "longitude": -21.9426,
+      "wind_speed_kmh": 13.0,
+      "solar_irradiance_wm2": 6.0,
+      "eco_compute_score": 5.0,
+      "agent_directive": "RESTRICT ROUTING: Avoid IS for non-urgent tasks. High grid carbon intensity relative to spot cost."
+    },
+    {
+      "machine_id": 10104,
+      "gpu_model": "H100 PCIe",
+      "num_gpus": 1,
+      "price_usd_per_hour": 2.4,
+      "location_country": "CA",
+      "latitude": 45.4215,
+      "longitude": -75.6972,
+      "wind_speed_kmh": 6.3,
+      "solar_irradiance_wm2": 0.0,
+      "eco_compute_score": 5.0,
+      "agent_directive": "RESTRICT ROUTING: Avoid CA for non-urgent tasks. High grid carbon intensity relative to spot cost."
     },
     {
       "machine_id": 10105,
@@ -30,9 +69,9 @@
       "location_country": "DE",
       "latitude": 50.1109,
       "longitude": 8.6821,
-      "wind_speed_kmh": 8.3,
-      "solar_irradiance_wm2": 0.0,
-      "eco_compute_score": 7.2,
+      "wind_speed_kmh": 5.2,
+      "solar_irradiance_wm2": 1.0,
+      "eco_compute_score": 5.0,
       "agent_directive": "RESTRICT ROUTING: Avoid DE for non-urgent tasks. High grid carbon intensity relative to spot cost."
     },
     {
@@ -43,49 +82,10 @@
       "location_country": "US",
       "latitude": 37.7749,
       "longitude": -122.4194,
-      "wind_speed_kmh": 3.0,
+      "wind_speed_kmh": 0.8,
       "solar_irradiance_wm2": 0.0,
-      "eco_compute_score": 5.8,
+      "eco_compute_score": 5.0,
       "agent_directive": "RESTRICT ROUTING: Avoid US for non-urgent tasks. High grid carbon intensity relative to spot cost."
-    },
-    {
-      "machine_id": 10101,
-      "gpu_model": "H100 SXM",
-      "num_gpus": 8,
-      "price_usd_per_hour": 2.85,
-      "location_country": "IS",
-      "latitude": 64.1466,
-      "longitude": -21.9426,
-      "wind_speed_kmh": 14.4,
-      "solar_irradiance_wm2": 0.0,
-      "eco_compute_score": 5.1,
-      "agent_directive": "RESTRICT ROUTING: Avoid IS for non-urgent tasks. High grid carbon intensity relative to spot cost."
-    },
-    {
-      "machine_id": 10102,
-      "gpu_model": "A100 SXM4",
-      "num_gpus": 8,
-      "price_usd_per_hour": 1.45,
-      "location_country": "NO",
-      "latitude": 59.9139,
-      "longitude": 10.7522,
-      "wind_speed_kmh": 2.2,
-      "solar_irradiance_wm2": 0.0,
-      "eco_compute_score": 5.0,
-      "agent_directive": "RESTRICT ROUTING: Avoid NO for non-urgent tasks. High grid carbon intensity relative to spot cost."
-    },
-    {
-      "machine_id": 10104,
-      "gpu_model": "H100 PCIe",
-      "num_gpus": 1,
-      "price_usd_per_hour": 2.4,
-      "location_country": "CA",
-      "latitude": 45.4215,
-      "longitude": -75.6972,
-      "wind_speed_kmh": 5.8,
-      "solar_irradiance_wm2": 0.0,
-      "eco_compute_score": 5.0,
-      "agent_directive": "RESTRICT ROUTING: Avoid CA for non-urgent tasks. High grid carbon intensity relative to spot cost."
     }
   ]
 }
